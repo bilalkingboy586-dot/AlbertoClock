@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img" aria-label="Alberto Heritage 1968 Rose Gold Vintage Watch">
+  <defs>
+    <radialGradient id="studioV" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#473222"/>
+      <stop offset="48%" stop-color="#1e1510"/>
+      <stop offset="100%" stop-color="#080605"/>
+    </radialGradient>
+    <linearGradient id="velvetPed" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2b1b13"/>
+      <stop offset="100%" stop-color="#0d0806"/>
+    </linearGradient>
+    <linearGradient id="roseCase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe5be"/>
+      <stop offset="32%" stop-color="#d89d65"/>
+      <stop offset="68%" stop-color="#9e6535"/>
+      <stop offset="100%" stop-color="#f2c897"/>
+    </linearGradient>
+    <linearGradient id="gator" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#29150b"/>
+      <stop offset="50%" stop-color="#61331b"/>
+      <stop offset="100%" stop-color="#241108"/>
+    </linearGradient>
+    <radialGradient id="creamDial" cx="48%" cy="40%" r="58%">
+      <stop offset="0%" stop-color="#fff9eb"/>
+      <stop offset="70%" stop-color="#ead5ab"/>
+      <stop offset="100%" stop-color="#bfa26c"/>
+    </radialGradient>
+    <filter id="softGlowV">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="600" height="450" fill="url(#studioV)"/>
+  <!-- Bokeh studio dust -->
+  <g fill="#f5d89c" opacity="0.16">
+    <circle cx="95" cy="88" r="18"/>
+    <circle cx="495" cy="110" r="24"/>
+    <circle cx="520" cy="310" r="14"/>
+    <circle cx="120" cy="325" r="22"/>
+  </g>
+  <!-- Velvet cushion horizon -->
+  <ellipse cx="300" cy="395" rx="260" ry="38" fill="url(#velvetPed)" opacity="0.85"/>
+  <ellipse cx="300" cy="390" rx="120" ry="16" fill="#000" opacity="0.65"/>
+
+  <!-- Hand-stitched Alligator Straps -->
+  <rect x="242" y="26" width="116" height="104" rx="8" fill="url(#gator)"/>
+  <rect x="242" y="320" width="116" height="104" rx="8" fill="url(#gator)"/>
+  <g stroke="#d4a66a" stroke-width="1.5" stroke-dasharray="5 5" opacity="0.8">
+    <line x1="254" y1="32" x2="254" y2="124"/>
+    <line x1="346" y1="32" x2="346" y2="124"/>
+    <line x1="254" y1="326" x2="254" y2="418"/>
+    <line x1="346" y1="326" x2="346" y2="418"/>
+  </g>
+
+  <!-- Sculpted Lugs & Fluted Crown -->
+  <path d="M226 112 L248 112 L248 338 L226 338 L210 290 L210 160 Z" fill="url(#roseCase)"/>
+  <path d="M374 112 L352 112 L352 338 L374 338 L390 290 L390 160 Z" fill="url(#roseCase)"/>
+  <rect x="415" y="213" width="18" height="24" rx="4" fill="url(#roseCase)"/>
+
+  <!-- Case & Champagne Sunburst Dial -->
+  <circle cx="300" cy="225" r="118" fill="url(#roseCase)"/>
+  <circle cx="300" cy="225" r="106" fill="url(#creamDial)" stroke="#8c5a2b" stroke-width="2"/>
+  <circle cx="300" cy="225" r="96" fill="none" stroke="#855a30" stroke-width="0.7" stroke-dasharray="2 4"/>
+  <circle cx="300" cy="225" r="68" fill="none" stroke="#9e6e3e" stroke-width="0.6" opacity="0.5"/>
+
+  <!-- Roman & Faceted Baton Indices -->
+  <g fill="#3a2312" font-family="Georgia, serif" font-size="16" font-weight="bold" text-anchor="middle">
+    <text x="300" y="148">XII</text>
+    <text x="377" y="231">III</text>
+    <text x="223" y="231">IX</text>
+  </g>
+  <g stroke="#7d4f25" stroke-width="3" stroke-linecap="round">
+    <line x1="342" y1="152" x2="335" y2="164"/>
+    <line x1="373" y1="183" x2="361" y2="190"/>
+    <line x1="373" y1="267" x2="361" y2="260"/>
+    <line x1="342" y1="298" x2="335" y2="286"/>
+    <line x1="258" y1="298" x2="265" y2="286"/>
+    <line x1="227" y1="267" x2="239" y2="260"/>
+    <line x1="227" y1="183" x2="239" y2="190"/>
+    <line x1="258" y1="152" x2="265" y2="164"/>
+  </g>
+
+  <!-- Recessed Small Seconds Subdial -->
+  <circle cx="300" cy="280" r="24" fill="#eeddbb" stroke="#8c5a2b" stroke-width="1.2"/>
+  <line x1="300" y1="280" x2="314" y2="265" stroke="#5b3317" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="300" cy="280" r="2.5" fill="#5b3317"/>
+
+  <text x="300" y="182" font-family="Georgia, serif" font-size="10.5" letter-spacing="2.4" fill="#4f331c" text-anchor="middle">ALBERTO HERITAGE</text>
+  <text x="300" y="195" font-family="Georgia, serif" font-style="italic" font-size="8" fill="#7c5636" text-anchor="middle">Geneve 1968</text>
+
+  <!-- Faceted Dauphine Hands -->
+  <polygon points="300,225 294,218 258,176 304,218" fill="#3a2312"/>
+  <polygon points="300,225 296,219 362,165 305,227" fill="#4f331c"/>
+  <circle cx="300" cy="225" r="5.5" fill="url(#roseCase)"/>
+
+  <!-- Sapphire Domed Crystal Reflection -->
+  <path d="M214 176 A106 106 0 0 1 372 152 L228 292 A106 106 0 0 1 214 176 Z" fill="#ffffff" opacity="0.18"/>
+</svg>

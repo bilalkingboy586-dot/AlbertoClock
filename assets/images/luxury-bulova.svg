@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Bulova Curv Chronograph">
+  <defs>
+    <radialGradient id="bgBul" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#241c2c"/>
+      <stop offset="100%" stop-color="#09070d"/>
+    </radialGradient>
+    <linearGradient id="darkSteel" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#222630"/>
+      <stop offset="50%" stop-color="#5a6375"/>
+      <stop offset="100%" stop-color="#1b1f27"/>
+    </linearGradient>
+    <linearGradient id="roseAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5c99f"/>
+      <stop offset="50%" stop-color="#c98553"/>
+      <stop offset="100%" stop-color="#7a4522"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bgBul)"/>
+  <ellipse cx="200" cy="365" rx="85" ry="11" fill="#000" opacity="0.55"/>
+  <!-- Strap -->
+  <rect x="152" y="25" width="96" height="85" rx="6" fill="url(#darkSteel)"/>
+  <rect x="152" y="290" width="96" height="85" rx="6" fill="url(#darkSteel)"/>
+  <!-- Case -->
+  <circle cx="200" cy="200" r="97" fill="url(#roseAccent)"/>
+  <circle cx="200" cy="200" r="88" fill="#101218"/>
+  <!-- Skeletonized Bulova Curv Dial -->
+  <circle cx="200" cy="200" r="76" fill="#080a0e" stroke="#c98553" stroke-width="1.2"/>
+  <circle cx="200" cy="200" r="46" fill="none" stroke="#c98553" stroke-width="2" stroke-dasharray="10 6" opacity="0.6"/>
+  <circle cx="200" cy="200" r="24" fill="none" stroke="#8592a6" stroke-width="1.8" stroke-dasharray="5 4" opacity="0.7"/>
+  <!-- Tuning Fork Emblem -->
+  <path d="M195 144 L195 156 M205 144 L205 156 M195 156 Q200 163 205 156 M200 160 L200 168" stroke="#f5c99f" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <text x="200" y="180" font-family="Arial, sans-serif" font-size="8" letter-spacing="2.2" fill="#f5c99f" text-anchor="middle">BULOVA</text>
+  <text x="200" y="242" font-family="Arial, sans-serif" font-size="6.5" letter-spacing="1.2" fill="#a0aec0" text-anchor="middle">CURV 262 kHz</text>
+  <!-- Hands -->
+  <line x1="200" y1="200" x2="232" y2="162" stroke="#f5c99f" stroke-width="4" stroke-linecap="round"/>
+  <line x1="200" y1="200" x2="150" y2="178" stroke="#f8fafc" stroke-width="3" stroke-linecap="round"/>
+  <line x1="200" y1="215" x2="200" y2="132" stroke="#e11d48" stroke-width="1.5"/>
+  <circle cx="200" cy="200" r="4.5" fill="#f5c99f"/>
+</svg>

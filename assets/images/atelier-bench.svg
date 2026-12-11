@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Alberto Master Watchmaker Atelier">
+  <defs>
+    <radialGradient id="atelierGlow" cx="60%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#3a2b1c"/>
+      <stop offset="55%" stop-color="#141821"/>
+      <stop offset="100%" stop-color="#07090d"/>
+    </radialGradient>
+    <linearGradient id="goldBar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff0b5"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#876617"/>
+    </linearGradient>
+    <radialGradient id="dialHero" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#1e2738"/>
+      <stop offset="100%" stop-color="#070a0f"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#atelierGlow)"/>
+  <g fill="#f5d89c" opacity="0.12">
+    <circle cx="110" cy="95" r="28"/>
+    <circle cx="690" cy="90" r="34"/>
+    <circle cx="710" cy="400" r="24"/>
+  </g>
+  <g opacity="0.16" stroke="#d4af37" fill="none">
+    <circle cx="620" cy="140" r="110" stroke-width="8" stroke-dasharray="14 10"/>
+    <circle cx="210" cy="390" r="140" stroke-width="10" stroke-dasharray="16 12"/>
+  </g>
+  <g transform="translate(460, 240)">
+    <circle cx="0" cy="0" r="168" fill="url(#goldBar)" opacity="0.96"/>
+    <circle cx="0" cy="0" r="156" fill="#0c1018" stroke="#d4af37" stroke-width="2"/>
+    <circle cx="0" cy="0" r="138" fill="url(#dialHero)"/>
+    <circle cx="0" cy="0" r="116" fill="none" stroke="#d4af37" stroke-width="0.9" stroke-dasharray="2 4" opacity="0.7"/>
+    <circle cx="0" cy="48" r="39" fill="#080a0f" stroke="#d4af37" stroke-width="2.2"/>
+    <circle cx="0" cy="48" r="24" fill="none" stroke="#f7e5a8" stroke-width="2.5" stroke-dasharray="8 4"/>
+    <line x1="-24" y1="48" x2="24" y2="48" stroke="#d4af37" stroke-width="2"/>
+    <line x1="0" y1="24" x2="0" y2="72" stroke="#d4af37" stroke-width="2"/>
+    <circle cx="0" cy="48" r="5" fill="#e11d48"/>
+    <g stroke="#f5e3a6" stroke-width="4" stroke-linecap="round">
+      <line x1="0" y1="-126" x2="0" y2="-108"/>
+      <line x1="126" y1="0" x2="108" y2="0"/>
+      <line x1="-126" y1="0" x2="-108" y2="0"/>
+      <line x1="63" y1="-109" x2="54" y2="-93"/>
+      <line x1="109" y1="-63" x2="93" y2="-54"/>
+      <line x1="-63" y1="-109" x2="-54" y2="-93"/>
+      <line x1="-109" y1="-63" x2="-93" y2="-54"/>
+    </g>
+    <text x="0" y="-65" font-family="Georgia, serif" font-size="16" letter-spacing="4" fill="#d4af37" text-anchor="middle">ALBERTO</text>
+    <text x="0" y="-48" font-family="Arial, sans-serif" font-size="8" letter-spacing="2.5" fill="#9aa3b2" text-anchor="middle">MASTER HOROLOGIE</text>
+    <line x1="0" y1="0" x2="-58" y2="-48" stroke="#f5f1e8" stroke-width="6" stroke-linecap="round"/>
+    <line x1="0" y1="0" x2="78" y2="-65" stroke="#d4af37" stroke-width="4" stroke-linecap="round"/>
+    <line x1="0" y1="24" x2="0" y2="-112" stroke="#f5f1e8" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="8" fill="url(#goldBar)"/>
+  </g>
+  <g transform="translate(170, 310) rotate(-18)" opacity="0.9">
+    <ellipse cx="0" cy="0" rx="48" ry="18" fill="#1f242d" stroke="url(#goldBar)" stroke-width="3"/>
+    <path d="M-44 0 L-32 62 L32 62 L44 0 Z" fill="#171b23" stroke="url(#goldBar)" stroke-width="2"/>
+    <ellipse cx="0" cy="0" rx="36" ry="12" fill="#38bdf8" opacity="0.24"/>
+  </g>
+</svg>

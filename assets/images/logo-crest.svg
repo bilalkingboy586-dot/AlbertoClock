@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Alberto Watch Company Crest">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f3df9b"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#9e7b22"/>
+    </linearGradient>
+    <radialGradient id="dialBg" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#1d2433"/>
+      <stop offset="100%" stop-color="#0b0e14"/>
+    </radialGradient>
+  </defs>
+  <!-- Crown -->
+  <path d="M46 18 L52 8 L60 15 L68 8 L74 18 Z" fill="url(#goldGrad)"/>
+  <circle cx="52" cy="7" r="2.2" fill="#f5e3a6"/>
+  <circle cx="60" cy="12" r="2.2" fill="#f5e3a6"/>
+  <circle cx="68" cy="7" r="2.2" fill="#f5e3a6"/>
+  <!-- Outer bezel -->
+  <circle cx="60" cy="64" r="44" fill="url(#goldGrad)"/>
+  <circle cx="60" cy="64" r="39" fill="url(#dialBg)" stroke="#d4af37" stroke-width="1.2"/>
+  <!-- Minute track ticks -->
+  <g stroke="#d4af37" stroke-width="1.4" opacity="0.85">
+    <line x1="60" y1="28" x2="60" y2="33"/>
+    <line x1="60" y1="95" x2="60" y2="100"/>
+    <line x1="24" y1="64" x2="29" y2="64"/>
+    <line x1="91" y1="64" x2="96" y2="64"/>
+    <line x1="78" y1="33" x2="75.5" y2="37.3"/>
+    <line x1="42" y1="95" x2="44.5" y2="90.7"/>
+    <line x1="91" y1="46" x2="86.7" y2="48.5"/>
+    <line x1="29" y1="82" x2="33.3" y2="79.5"/>
+    <line x1="42" y1="33" x2="44.5" y2="37.3"/>
+    <line x1="78" y1="95" x2="75.5" y2="90.7"/>
+    <line x1="29" y1="46" x2="33.3" y2="48.5"/>
+    <line x1="91" y1="82" x2="86.7" y2="79.5"/>
+  </g>
+  <!-- Monogram A -->
+  <path d="M47 82 L60 44 L73 82 M52 70 L68 70" fill="none" stroke="url(#goldGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Hands -->
+  <line x1="60" y1="64" x2="60" y2="42" stroke="#f5f1e8" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+  <line x1="60" y1="64" x2="75" y2="55" stroke="#d4af37" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="60" cy="64" r="3" fill="#f3df9b"/>
+</svg>

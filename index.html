@@ -1,0 +1,1471 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alberto Watch Company | Luxury Timepieces, Repair &amp; Appraisal</title>
+  <meta name="description"
+    content="Alberto Watch Company — Full-service watch repair, certified horological appraisals, and authorized retail for Rolex, Citizen Eco-Drive, Bulova, Michael Kors, vintage watches, smartwatches, and fine clocks.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+  <!-- Top Header & Navigation Bar -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <!-- Brand Logo (Top Left) -->
+      <a href="#home" class="brand-logo" data-route="home" aria-label="Alberto Watch Company Home">
+        <img src="assets/images/logo-crest.svg" alt="Alberto Watch Company Logo" class="brand-logo-img" width="46"
+          height="46">
+        <div class="brand-text">
+          <span class="brand-name">ALBERTO</span>
+          <span class="brand-sub">WATCH COMPANY · EST. 1984</span>
+        </div>
+      </a>
+
+      <!-- Primary SPA Navigation -->
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="#home" class="nav-link active" data-route="home">Home</a>
+          </li>
+
+          <!-- Products with Fade-In / Fade-Out Submenu -->
+          <li class="nav-item has-dropdown" id="productsMenuItem">
+            <a href="#products" class="nav-link" data-route="products" aria-haspopup="true" aria-expanded="false">
+              Products <span class="caret" aria-hidden="true">▾</span>
+            </a>
+            <ul class="dropdown-menu fade-menu" role="menu" aria-label="Product Line-ups">
+              <li role="none"><a href="#products/all" class="dropdown-link" data-route="products" data-lineup="all"
+                  role="menuitem">All Timepieces (24)</a></li>
+              <li role="none"><a href="#products/luxury" class="dropdown-link" data-route="products"
+                  data-lineup="Luxury" role="menuitem">Luxury Watches</a></li>
+              <li role="none"><a href="#products/vintage" class="dropdown-link" data-route="products"
+                  data-lineup="Vintage" role="menuitem">Vintage Collection</a></li>
+              <li role="none"><a href="#products/smart" class="dropdown-link" data-route="products"
+                  data-lineup="Smart Watches" role="menuitem">Smart Watches</a></li>
+              <li role="none"><a href="#products/clocks" class="dropdown-link" data-route="products"
+                  data-lineup="Clocks" role="menuitem">Heirloom Clocks</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a href="#technology" class="nav-link" data-route="technology">Technology</a>
+          </li>
+          <li class="nav-item">
+            <a href="#pricelist" class="nav-link" data-route="pricelist">Price List</a>
+          </li>
+          <li class="nav-item">
+            <a href="#gallery" class="nav-link" data-route="gallery">Gallery</a>
+          </li>
+          <li class="nav-item">
+            <a href="#locator" class="nav-link" data-route="locator">Store Locator</a>
+          </li>
+
+          <!-- Support with Fade-In / Fade-Out Submenu -->
+          <li class="nav-item has-dropdown" id="supportMenuItem">
+            <a href="#support" class="nav-link" data-route="support" aria-haspopup="true" aria-expanded="false">
+              Support <span class="caret" aria-hidden="true">▾</span>
+            </a>
+            <ul class="dropdown-menu fade-menu" role="menu" aria-label="Support Options">
+              <li role="none"><a href="#support" class="dropdown-link" data-route="support" data-support-tab="repair"
+                  role="menuitem">Watch Repair &amp; Service</a></li>
+              <li role="none"><a href="#support" class="dropdown-link" data-route="support" data-support-tab="appraisal"
+                  role="menuitem">Certified Appraisal</a></li>
+              <li role="none"><a href="#support" class="dropdown-link" data-route="support" data-support-tab="faq"
+                  role="menuitem">Warranty &amp; Care FAQ</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a href="#about" class="nav-link" data-route="about">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link" data-route="contact">Contact Us</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Top-Right Mode Switch + Visitor Counter Beside Logo Image -->
+      <div class="header-right">
+        <button type="button" class="mode-pill-btn" id="layoutModeBtn"
+          title="Switch between Focused Page View and Continuous Long-Page Scroll">
+          Long Page: <strong id="layoutModeLabel">OFF</strong>
+        </button>
+        <div class="visitor-badge" title="Total Storefront Visitors">
+          <img src="assets/images/logo-crest.svg" alt="Alberto Emblem" class="visitor-logo-img" width="26" height="26">
+          <div class="visitor-meta">
+            <span class="visitor-label">VISITORS</span>
+            <span class="visitor-count" id="visitorCount">1,482</span>
+          </div>
+        </div>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu"
+          aria-expanded="false">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Single-Page Application Container -->
+  <main class="spa-main" id="spaMain">
+
+    <!-- ==================== VIEW: HOME (LONG EDITORIAL LANDING PAGE) ==================== -->
+    <section class="spa-view active" id="view-home" data-view="home">
+      <!-- Band 1: Hero Banner -->
+      <div class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="eyebrow">FULL-SERVICE HOROLOGY · REPAIR · APPRAISAL · RETAIL</span>
+            <h1 class="hero-title">Timeless Craftsmanship &amp; <em>Precision</em> on Every Wrist</h1>
+            <p class="hero-desc">
+              Alberto Watch Company curates the world's finest timepieces—from Swiss mechanical icons and heirloom
+              clocks to solar Eco-Drive chronographs and connected luxury smartwatches—backed by master watchmakers and
+              certified appraisal specialists.
+            </p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-gold" data-nav-target="products" data-lineup="all">Explore
+                Collections</button>
+              <button type="button" class="btn btn-outline" data-nav-target="support">Book Repair or Appraisal</button>
+              <button type="button" class="btn btn-outline" id="enableLongPageHeroBtn">Read Full Long Page ↓</button>
+            </div>
+            <div class="hero-stats">
+              <div class="stat-pill">
+                <strong>42+ Years</strong>
+                <span>Master Watchmaking</span>
+              </div>
+              <div class="stat-pill">
+                <strong>4 Salons</strong>
+                <span>NY · LA · CHI · MIA</span>
+              </div>
+              <div class="stat-pill">
+                <strong>100% Certified</strong>
+                <span>Authenticity &amp; Warranty</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-frame">
+              <video src="assets/images/watch.mp4" autoplay muted loop playsinline controls
+                style="height: 60vh; width: 90vh;" class="hero-img"></video>
+              <div class="hero-caption">
+                <span class="caption-tag">ATELIER SIGNATURE</span>
+                <p>Authorized Boutique: Rolex · Citizen Eco-Drive · Bulova · Michael Kors</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Band 2: Authorized Brands Strip -->
+      <div class="brands-strip">
+        <div class="container brands-inner">
+          <span class="brands-label">AUTHORIZED PARTNER &amp; CURATOR</span>
+          <div class="brands-list">
+            <button type="button" class="brand-chip" data-brand-jump="Rolex">ROLEX</button>
+            <button type="button" class="brand-chip" data-brand-jump="Citizen Eco-Drive">CITIZEN ECO-DRIVE</button>
+            <button type="button" class="brand-chip" data-brand-jump="Bulova">BULOVA</button>
+            <button type="button" class="brand-chip" data-brand-jump="Michael Kors">MICHAEL KORS</button>
+            <button type="button" class="brand-chip" data-brand-jump="Alberto Heritage">ALBERTO HERITAGE</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Band 3: Product Line-ups Overview -->
+      <div class="section-block">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">CURATED LINE-UPS</span>
+            <h2>Select a Product Line-Up</h2>
+            <p>Choose any horological category to explore the complete catalog, technical specifications, and pricing.
+            </p>
+          </div>
+          <div class="lineup-grid" id="homeLineupGrid">
+            <article class="lineup-card" data-select-lineup="Luxury">
+              <div class="lineup-img-wrap">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7_GA7wf7PBeGVMYx-1fcg0c3cztQ577VUVzmpBgXF3GWz18Apz7BFss4d&s=10"
+                  alt="Luxury Watches Collection">
+              </div>
+              <div class="lineup-body">
+                <span class="lineup-tag">SWISS &amp; PRESTIGE · 6 MODELS</span>
+                <h3>Luxury Watches</h3>
+                <p>Chronometer-certified Rolex divers, Datejust icons, Daytona chronographs, and gold-finished prestige
+                  watches.</p>
+                <span class="lineup-cta">View Complete Line-Up →</span>
+              </div>
+            </article>
+
+            <article class="lineup-card" data-select-lineup="Vintage">
+              <div class="lineup-img-wrap">
+                <img
+                  src="https://www.hemswell-antiques.com/images/uploads/blog_images/beginners-guide-to-buying-antique-watches-915x519_mSGw.webp"
+                  alt="Vintage Watches Collection">
+              </div>
+              <div class="lineup-body">
+                <span class="lineup-tag">ESTATE &amp; COLLECTIBLE · 5 MODELS</span>
+                <h3>Vintage Collection</h3>
+                <p>Restored mid-century mechanical dress pieces, tuning-fork classics, and authenticated estate
+                  rarities.</p>
+                <span class="lineup-cta">View Complete Line-Up →</span>
+              </div>
+            </article>
+
+            <article class="lineup-card" data-select-lineup="Smart Watches">
+              <div class="lineup-img-wrap">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3bH8qi85POyhGO3a72CB7DtrxVYhSVXOyCV6u4K4G7w&s"
+                  alt="Smart Watches Collection">
+              </div>
+              <div class="lineup-body">
+                <span class="lineup-tag">CONNECTED HOROLOGY · 6 MODELS</span>
+                <h3>Smart Watches</h3>
+                <p>Michael Kors Gen 6 wearables, TAG Heuer Connected, and Citizen CZ Smart hybrids blending classic
+                  styling with biometric telemetry.</p>
+                <span class="lineup-cta">View Complete Line-Up →</span>
+              </div>
+            </article>
+
+            <article class="lineup-card" data-select-lineup="Clocks">
+              <div class="lineup-img-wrap">
+                <img src="https://clockrepairstudio.com/wp-content/uploads/heirloom-shelf-clock-sq-888x888.jpg"
+                  alt="Clocks and Regulators Collection">
+              </div>
+              <div class="lineup-body">
+                <span class="lineup-tag">ARCHITECTURAL TIME · 7 MODELS</span>
+                <h3>Heirloom Clocks</h3>
+                <p>Mahogany Westminster-chime mantel clocks, longcase grandfather clocks, and brass regulator wall
+                  clocks.</p>
+                <span class="lineup-cta">View Complete Line-Up →</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- Band 4: Featured Collector Spotlight -->
+      <div class="section-block section-alt">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">CONNOISSEUR SELECTION</span>
+            <h2>Featured Signature Timepieces</h2>
+            <p>Handpicked flagship pieces inspected and regulated by our Fifth Avenue bench. Click any watch for full
+              specifications.</p>
+          </div>
+          <div class="products-grid" id="homeFeaturedGrid"></div>
+          <div class="center-cta">
+            <button type="button" class="btn btn-gold" data-nav-target="products" data-lineup="all">Browse Full 24-Piece
+              Catalog</button>
+            <button type="button" class="btn btn-outline" data-nav-target="pricelist">View Official Price List</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Band 5: The Atelier 4-Step Craftsmanship Process -->
+      <div class="section-block">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">ATELIER METHODOLOGY</span>
+            <h2>Inside Our 4-Stage Service &amp; Appraisal Workflow</h2>
+            <p>Every watch entrusted to Alberto undergoes clinical precision from initial diagnostics to archival
+              certification.</p>
+          </div>
+          <div class="process-grid">
+            <div class="process-step">
+              <span class="step-num">01</span>
+              <h3>Microscopic Intake</h3>
+              <p>High-resolution case photography, amplitude rate verification, and serial provenance logging under 40×
+                stereo microscopy.</p>
+            </div>
+            <div class="process-step">
+              <span class="step-num">02</span>
+              <h3>Ultrasonic Teardown</h3>
+              <p>Complete disassembly of barrel, gear train, and escapement followed by multi-bath ultrasonic solvent
+                purification.</p>
+            </div>
+            <div class="process-step">
+              <span class="step-num">03</span>
+              <h3>Lubrication &amp; Timing</h3>
+              <p>Synthetic Moebius micro-oiling, 5-position COSC timing regulation, and multi-bar wet/dry pressure seal
+                testing.</p>
+            </div>
+            <div class="process-step">
+              <span class="step-num">04</span>
+              <h3>Certified Delivery</h3>
+              <p>Final 72-hour power reserve audit, signed 24-month warranty card, or GIA/NAWCC insurance appraisal
+                dossier.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Band 6: Three Pillars of Service -->
+      <div class="section-block section-alt">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">FIRST-CLASS SERVICE</span>
+            <h2>Repair, Appraisal &amp; Retail Excellence</h2>
+          </div>
+          <div class="services-grid">
+            <div class="service-card">
+              <div class="service-icon">⚙</div>
+              <h3>Master Watch Repair</h3>
+              <p>Complete ultrasonic movement overhauls, crystal replacement, water-pressure testing, and vintage
+                mainspring restoration.</p>
+              <button type="button" class="text-link" data-nav-target="support">Schedule Service →</button>
+            </div>
+            <div class="service-card">
+              <div class="service-icon">◈</div>
+              <h3>Certified Appraisals</h3>
+              <p>Insurance, estate, and resale valuations issued by accredited horologists with serial verification and
+                market certificates.</p>
+              <button type="button" class="text-link" data-nav-target="support">Request Appraisal →</button>
+            </div>
+            <div class="service-card">
+              <div class="service-icon">✦</div>
+              <h3>Transparent Price List</h3>
+              <p>Browse every wristwatch and clock across all line-ups with live availability, caliber specs, and
+                transparent retail pricing.</p>
+              <button type="button" class="text-link" data-nav-target="pricelist">View Price List →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Band 7: Collector Guarantees & Provenance Standards -->
+      <div class="section-block">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">THE ALBERTO STANDARD</span>
+            <h2>Collector Provenance &amp; Ownership Guarantees</h2>
+            <p>Every watch and heirloom clock sold or restored at Alberto is backed by verifiable bench testing,
+              archival documentation, and concierge stewardship.</p>
+          </div>
+          <div class="guide-grid">
+            <div class="guide-card">
+              <h4>40× Serial &amp; Hallmark Microscopy</h4>
+              <p>Every case reference, rehaut engraving, movement bridge number, and dial font is inspected under stereo
+                microscopy before entering our vault.</p>
+            </div>
+            <div class="guide-card">
+              <h4>5-Position Witschi Timing</h4>
+              <p>Mechanical calibers are regulated across crown-up, crown-down, and dial-horizontal orientations to
+                guarantee COSC-grade daily precision.</p>
+            </div>
+            <div class="guide-card">
+              <h4>Climate-Controlled Vault &amp; Transit</h4>
+              <p>All estate and luxury pieces are housed in humidity-balanced safes and dispatched nationwide via
+                fully insured armored or overnight courier.</p>
+            </div>
+            <div class="guide-card">
+              <h4>Lifetime Collector Upgrade Credit</h4>
+              <p>Trade in any Alberto-purchased Rolex, vintage dress piece, or chronometer toward higher-tier
+                complications with transparent market valuation.</p>
+            </div>
+            <div class="guide-card">
+              <h4>Complete Box, Papers &amp; Dossier</h4>
+              <p>Accompanied by factory presentation boxes, serial provenance sheets, water-pressure receipts, and
+                signed 24-month to 10-year warranty cards.</p>
+            </div>
+            <div class="guide-card">
+              <h4>In-Home Clockmaker Service</h4>
+              <p>Dedicated master clockmakers provide on-site pendulum leveling, chime tuning, and cable inspection for
+                longcase clocks in NY, LA, CHI &amp; MIA.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Band 8: Client Testimonials, Horological Journal & Private Salon CTA -->
+      <div class="section-block section-alt">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">COLLECTOR VOICES</span>
+            <h2>Trusted by Collectors Nationwide</h2>
+          </div>
+          <div class="testimonials-grid" id="homeTestimonialsGrid"></div>
+
+          <div class="sub-section-panel">
+            <span class="eyebrow">ATELIER JOURNAL &amp; CARE NOTES</span>
+            <h3>Essential Horological Insights for Collectors</h3>
+            <div class="guide-grid">
+              <div class="guide-card">
+                <h4>Why Ultrasonic Servicing Matters Every 5–7 Years</h4>
+                <p>Synthetic watch oils gradually shear under 28,800 vph friction. Timely ultrasonic cleaning prevents
+                  pivot wear on balance staffs and escapement jewels.</p>
+              </div>
+              <div class="guide-card">
+                <h4>Maximizing Eco-Drive &amp; UHF Longevity</h4>
+                <p>Storing light-powered watches face-up near ambient daylight maintains full lithium charge, while
+                  annual
+                  gasket lubrication preserves 200 m dive seals.</p>
+              </div>
+              <div class="guide-card">
+                <h4>Caring for Antique Westminster Chime Clocks</h4>
+                <p>Always advance minute hands clockwise past chime quarters, keep mahogany cabinets out of direct
+                  radiators, and oil brass bushings every 4–5 years.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cta-banner">
+            <div>
+              <span class="eyebrow">PRIVATE APPOINTMENTS</span>
+              <h3>Experience a Private Salon Viewing or Estate Valuation</h3>
+              <p>Visit our New York, Beverly Hills, Chicago, or Miami ateliers—or browse every section on one continuous
+                page.</p>
+            </div>
+            <div class="cta-banner-actions">
+              <button type="button" class="btn btn-gold" data-nav-target="contact">Contact Concierge</button>
+              <button type="button" class="btn btn-outline" data-nav-target="locator">Find Nearest Salon</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: PRODUCTS (LONG CATALOG + COMPARISON + GUIDE) ==================== -->
+    <section class="spa-view" id="view-products" data-view="products">
+      <div class="container section-block">
+        <div class="section-header">
+          <span class="eyebrow">THE ALBERTO CATALOG</span>
+          <h2 id="productsHeading">All Timepieces &amp; Clocks</h2>
+          <p>Select any product line-up below to display the complete list of watches and clocks. Click any item to open
+            full specifications in a popup window.</p>
+        </div>
+
+        <!-- Line-up Filter Controls -->
+        <div class="filter-bar">
+          <div class="lineup-tabs" id="lineupTabs" role="tablist" aria-label="Product Line-up Filter">
+            <button type="button" class="tab-btn active" data-lineup="all" role="tab">All Line-ups</button>
+            <button type="button" class="tab-btn" data-lineup="Luxury" role="tab">Luxury</button>
+            <button type="button" class="tab-btn" data-lineup="Vintage" role="tab">Vintage</button>
+            <button type="button" class="tab-btn" data-lineup="Smart Watches" role="tab">Smart Watches</button>
+            <button type="button" class="tab-btn" data-lineup="Clocks" role="tab">Clocks</button>
+          </div>
+          <div class="filter-inputs">
+            <select id="brandFilter" class="form-control" aria-label="Filter by brand">
+              <option value="all">All Brands</option>
+              <option value="Rolex">Rolex</option>
+              <option value="Citizen Eco-Drive">Citizen Eco-Drive</option>
+              <option value="Bulova">Bulova</option>
+              <option value="Michael Kors">Michael Kors</option>
+              <option value="TAG Heuer">TAG Heuer</option>
+              <option value="Alberto Heritage">Alberto Heritage</option>
+            </select>
+            <select id="priceTierFilter" class="form-control" aria-label="Filter by price range">
+              <option value="all">All Price Tiers</option>
+              <option value="under1000">Under $1,000</option>
+              <option value="1000to5000">$1,000 – $5,000</option>
+              <option value="over5000">$5,000+</option>
+            </select>
+            <input type="search" id="productSearch" class="form-control" placeholder="Search model, ref, or movement..."
+              aria-label="Search watches">
+          </div>
+        </div>
+
+        <div class="catalog-meta">
+          <span id="productCountLabel">Showing all timepieces</span>
+          <button type="button" class="text-link" data-nav-target="pricelist">Switch to Full Price List Table →</button>
+        </div>
+
+        <!-- Product Cards Grid -->
+        <div class="products-grid" id="productsGrid"></div>
+
+        <!-- Side-by-Side Comparison Strip -->
+        <div class="sub-section-panel">
+          <div class="panel-header">
+            <div>
+              <span class="eyebrow">SIDE-BY-SIDE SPECIFICATION BENCH</span>
+              <h3>Compare Up to 3 Timepieces</h3>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" id="clearCompareBtn">Clear Comparison</button>
+          </div>
+          <p class="muted-note">Use the "+ Compare" button on any product card above to inspect movements, materials,
+            water resistance, and pricing side-by-side.</p>
+          <div id="compareTableContainer" class="table-responsive"></div>
+        </div>
+
+        <!-- Collector's Sizing, Materials & Care Guide -->
+        <div class="sub-section-panel">
+          <span class="eyebrow">CLIENT ADVISORY</span>
+          <h3>Collector's Sizing, Metallurgy &amp; Care Guide</h3>
+          <div class="guide-grid">
+            <div class="guide-card">
+              <h4>33 mm – 36 mm · Classic Dress</h4>
+              <p>Ideal for vintage pieces and tailored cuffs (e.g., Datejust 36, Alberto Heritage 1968). Balanced
+                vintage proportions on slender to medium wrists.</p>
+            </div>
+            <div class="guide-card">
+              <h4>38 mm – 41 mm · Sport &amp; Chronometer</h4>
+              <p>Modern all-purpose versatility exemplified by the Submariner 41 and Daytona 40, pairing legibility with
+                ergonomic Oyster bracelets.</p>
+            </div>
+            <div class="guide-card">
+              <h4>42 mm – 45 mm · Chrono &amp; Smart</h4>
+              <p>Built for multi-subdial Eco-Drive pilots, curved 262 kHz chronographs, and high-visibility AMOLED
+                smartwatch telemetry.</p>
+            </div>
+            <div class="guide-card">
+              <h4>Oystersteel, 18k Gold &amp; Grade 5 Titanium</h4>
+              <p>904L Oystersteel resists saltwater corrosion, 18k yellow and rose gold deliver heirloom warmth, and
+                brushed titanium cuts wrist weight by 40%.</p>
+            </div>
+            <div class="guide-card">
+              <h4>Sapphire, Cyclops &amp; Domed Crystals</h4>
+              <p>Scratch-proof 2,000-Vickers synthetic sapphire protects modern bezels, while warm domed acrylic
+                preserves
+                1960s and 1970s vintage character.</p>
+            </div>
+            <div class="guide-card">
+              <h4>Alligator Leather &amp; Bracelet Stewardship</h4>
+              <p>Condition saddle-stitched alligator straps away from moisture, rinse Oyster bracelets with mild soap,
+                and store automatics in dust-sealed watch rolls.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Authorized Maisons & Brand Highlights -->
+        <div class="sub-section-panel">
+          <span class="eyebrow">AUTHORIZED PARTNER MAISONS</span>
+          <h3>Explore Our Curated Watch &amp; Clock Brands</h3>
+          <div class="guide-grid">
+            <div class="guide-card">
+              <h4>Rolex · Swiss Perpetual Icons</h4>
+              <p>COSC-certified divers, Datejust dress chronometers, Cosmograph Daytonas, and authenticated 1970s
+                Oyster Perpetual estate references.</p>
+            </div>
+            <div class="guide-card">
+              <h4>Citizen Eco-Drive · Solar Aviation</h4>
+              <p>Light-powered atomic radio chronographs and hybrid fatigue-AI smartwatches engineered for zero battery
+                replacements.</p>
+            </div>
+            <div class="guide-card">
+              <h4>Bulova · 262 kHz &amp; Regulators</h4>
+              <p>Curved titanium ultra-high-frequency chronographs, space-age Accutron tributes, and solid walnut
+                cathedral &amp; regulator wall clocks.</p>
+            </div>
+            <div class="guide-card">
+              <h4>Michael Kors · Sculpted Fashion Tech</h4>
+              <p>Oversized gold Roman-numeral chronographs alongside rapid-charge WearOS Gen 6 Bradshaw and pavé
+                connected silhouettes.</p>
+            </div>
+            <div class="guide-card">
+              <h4>TAG Heuer · Connected Performance</h4>
+              <p>Sandblasted titanium smart chronographs merging Swiss ceramic tachymeter bezels with high-contrast
+                OLED telemetry.</p>
+            </div>
+            <div class="guide-card">
+              <h4>Alberto Heritage · Fifth Avenue Vault</h4>
+              <p>Bespoke 18k rose-gold mid-century restorations, Art Deco dress pieces, naval brass desk chronometers,
+                and Kieninger longcase clocks.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Buying Confidence Strip -->
+        <div class="sub-section-panel">
+          <span class="eyebrow">PURCHASE ASSURANCE</span>
+          <h3>Included With Every Alberto Acquisition</h3>
+          <div class="services-grid">
+            <div class="service-card">
+              <div class="service-icon">✓</div>
+              <h3>Verified Authenticity Dossier</h3>
+              <p>Every watch includes serial check, movement inspection report, and official Alberto appraisal summary.
+              </p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon">❖</div>
+              <h3>Insured White-Glove Shipping</h3>
+              <p>Complimentary armored or priority overnight delivery with signature confirmation across all 50 states.
+              </p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon">⧗</div>
+              <h3>Complimentary Strap &amp; Link Sizing</h3>
+              <p>Custom bracelet link adjustment and pressure-seal check before dispatch or during your salon pickup.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: TECHNOLOGY (LONG ENGINEERING DEEP-DIVE) ==================== -->
+    <section class="spa-view" id="view-technology" data-view="technology">
+      <div class="container section-block">
+        <div class="section-header">
+          <span class="eyebrow">HOROLOGICAL ENGINEERING</span>
+          <h2>Watch &amp; Clock Technology</h2>
+          <p>Explore the movements and innovations powering our watches and clocks. Select any technology to view
+            matching models.</p>
+        </div>
+
+        <div class="tech-grid" id="techCardsGrid"></div>
+
+        <div class="tech-products-panel">
+          <div class="panel-header">
+            <h3 id="techSelectedTitle">Timepieces Using Selected Technology</h3>
+            <span class="badge-gold" id="techMatchCount">0 Models</span>
+          </div>
+          <div class="products-grid compact-grid" id="techProductsGrid"></div>
+        </div>
+
+        <!-- Movement Architecture Comparison Matrix -->
+        <div class="sub-section-panel">
+          <span class="eyebrow">ENGINEERING BENCHMARKS</span>
+          <h3>Horological Movement Comparison Matrix</h3>
+          <div class="table-responsive">
+            <table class="price-table" id="techMatrixTable">
+              <thead>
+                <tr>
+                  <th>Technology</th>
+                  <th>Power Source</th>
+                  <th>Rated Accuracy</th>
+                  <th>Seconds Motion</th>
+                  <th>Recommended Service</th>
+                </tr>
+              </thead>
+              <tbody id="techMatrixBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Inside the Escapement & Oscillation Lab -->
+        <div class="sub-section-panel">
+          <span class="eyebrow">CALIBRATION DEEP-DIVE</span>
+          <h3>Inside the Escapement &amp; Oscillation Lab</h3>
+          <div class="process-grid">
+            <div class="process-step">
+              <span class="step-num">01</span>
+              <h3>Parachrom &amp; Coaxial Calibers</h3>
+              <p>Paramagnetic niobium-zirconium hairsprings beating at 28,800 vph resist shocks, temperature shifts,
+                and everyday magnetic fields.</p>
+            </div>
+            <div class="process-step">
+              <span class="step-num">02</span>
+              <h3>Photovoltaic Eco-Drive Cells</h3>
+              <p>Micro-perforated dials channel natural and indoor light onto amorphous silicon cells, storing up to
+                six months of dark reserve.</p>
+            </div>
+            <div class="process-step">
+              <span class="step-num">03</span>
+              <h3>262 kHz Torsional Quartz</h3>
+              <p>Three-prong crystal resonators vibrate 8× faster than standard quartz, achieving ±10 sec/year precision
+                and a fluid 16-beat sweep.</p>
+            </div>
+            <div class="process-step">
+              <span class="step-num">04</span>
+              <h3>Brass Pendulum &amp; Chime Trains</h3>
+              <p>Cable-driven Kieninger movements pair deadbeat escapements with resonant Westminster, Whittington, and
+                St. Michael chime rods.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Water Resistance, Magnetism & Shock Standards -->
+        <div class="sub-section-panel">
+          <span class="eyebrow">STANDARDS &amp; TESTING</span>
+          <h3>Water Resistance, Anti-Magnetic &amp; Shock Standards</h3>
+          <div class="guide-grid">
+            <div class="guide-card">
+              <h4>30 m (3 ATM) · Splash &amp; Dress</h4>
+              <p>Protected against incidental rain and handwashing. Suitable for vintage dress pieces and leather-strap
+                chronographs.</p>
+            </div>
+            <div class="guide-card">
+              <h4>100 m (10 ATM) · Everyday Sport</h4>
+              <p>Equipped with screw-down crowns and triple-gasket seals for swimming and active daily wear.</p>
+            </div>
+            <div class="guide-card">
+              <h4>200 m – 300 m · Certified Diver</h4>
+              <p>Pressure-tested in our wet-chamber tank above rated depth with unidirectional timing bezels and
+                luminous indices.</p>
+            </div>
+            <div class="guide-card">
+              <h4>Anti-Magnetic Shielding</h4>
+              <p>Modern blue hairsprings and soft-iron inner cages protect rate stability near speakers, laptops, and
+                magnetic clasps.</p>
+            </div>
+            <div class="guide-card">
+              <h4>Paraflex &amp; Incabloc Shock Springs</h4>
+              <p>Lyre-shaped jewel settings absorb sudden wrist impacts by up to 50%, preventing balance-staff pivot
+                fractures.</p>
+            </div>
+            <div class="guide-card">
+              <h4>Witschi Amplitude Diagnostics</h4>
+              <p>Every serviced watch is audited for 270°–315° horizontal amplitude and sub-0.2 ms beat error before
+                final sign-off.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Horological Materials & Optics Reference Table -->
+        <div class="sub-section-panel">
+          <span class="eyebrow">METALLURGY &amp; OPTICS</span>
+          <h3>Case Alloys, Crystals &amp; Luminescence Reference</h3>
+          <div class="table-responsive">
+            <table class="price-table">
+              <thead>
+                <tr>
+                  <th>Material / Component</th>
+                  <th>Key Technical Property</th>
+                  <th>Hardness / Rating</th>
+                  <th>Featured Models</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>904L Oystersteel</strong></td>
+                  <td>High-chromium corrosion &amp; saltwater resistance</td>
+                  <td>Mirror-polish alloy</td>
+                  <td>Submariner Rolesor, Datejust 36, Oyster 1974</td>
+                </tr>
+                <tr>
+                  <td><strong>Grade 5 Brushed Titanium</strong></td>
+                  <td>40% lighter than steel, hypoallergenic durability</td>
+                  <td>High tensile strength</td>
+                  <td>Curv Chronograph, Alberto &amp; TAG Connected</td>
+                </tr>
+                <tr>
+                  <td><strong>Synthetic Sapphire Crystal</strong></td>
+                  <td>Anti-reflective optics &amp; 2.5× Cyclops lens</td>
+                  <td>~2,000 Vickers (Mohs 9)</td>
+                  <td>Rolex Line-up, Navihawk, Alberto Titanium</td>
+                </tr>
+                <tr>
+                  <td><strong>Cerachrom Ceramic Bezel</strong></td>
+                  <td>Fade-proof UV stability &amp; engraved gold numerals</td>
+                  <td>Virtually scratch-proof</td>
+                  <td>Submariner Date Rolesor, Cosmograph Daytona</td>
+                </tr>
+                <tr>
+                  <td><strong>Chromalight &amp; Super-LumiNova</strong></td>
+                  <td>Long-duration blue/green nocturnal legibility</td>
+                  <td>8+ hr afterglow</td>
+                  <td>Rolex Divers, Citizen Promaster Navihawk</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: PRICE LIST (RETAIL + REPAIR & APPRAISAL RATES) ==================== -->
+    <section class="spa-view" id="view-pricelist" data-view="pricelist">
+      <div class="container section-block">
+        <div class="section-header">
+          <span class="eyebrow">OFFICIAL RETAIL SCHEDULE</span>
+          <h2>Complete Watch &amp; Clock Price List</h2>
+          <p>Comprehensive retail pricing across all 24 models and line-ups. Click any timepiece row to view detailed
+            specifications.</p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-inputs">
+            <select id="priceLineupFilter" class="form-control" aria-label="Filter price list by line-up">
+              <option value="all">All Line-ups</option>
+              <option value="Luxury">Luxury</option>
+              <option value="Vintage">Vintage</option>
+              <option value="Smart Watches">Smart Watches</option>
+              <option value="Clocks">Clocks</option>
+            </select>
+            <select id="priceSort" class="form-control" aria-label="Sort price list">
+              <option value="lineup">Sort: By Line-up</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="brand">Brand: A to Z</option>
+            </select>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm" id="printPriceListBtn">Print Price List</button>
+        </div>
+
+        <div class="table-responsive">
+          <table class="price-table" id="priceTable">
+            <thead>
+              <tr>
+                <th>Reference</th>
+                <th>Model &amp; Brand</th>
+                <th>Line-Up</th>
+                <th>Technology / Movement</th>
+                <th>Availability</th>
+                <th class="text-right">Price (USD)</th>
+                <th class="text-center">Action</th>
+              </tr>
+            </thead>
+            <tbody id="priceTableBody"></tbody>
+          </table>
+        </div>
+
+        <!-- Repair & Appraisal Rate Card -->
+        <div class="sub-section-panel">
+          <div class="panel-header">
+            <div>
+              <span class="eyebrow">ATELIER FEE SCHEDULE</span>
+              <h3>Watch Repair, Restoration &amp; Appraisal Price Guide</h3>
+            </div>
+            <button type="button" class="btn btn-gold btn-sm" data-nav-target="support">Book a Service Ticket</button>
+          </div>
+          <div class="table-responsive">
+            <table class="price-table">
+              <thead>
+                <tr>
+                  <th>Atelier Service</th>
+                  <th>Estimated Turnaround</th>
+                  <th>Coverage / Deliverable</th>
+                  <th class="text-right">Standard Fee</th>
+                </tr>
+              </thead>
+              <tbody id="repairRatesBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: GALLERY (VIDEOS + 16 IMAGES + DIAL FINISH GUIDE) ==================== -->
+    <section class="spa-view" id="view-gallery" data-view="gallery">
+      <div class="container section-block">
+        <div class="section-header">
+          <span class="eyebrow">VISUAL &amp; MOTION EXHIBITION</span>
+          <h2>Horological Video &amp; Image Gallery</h2>
+          <p>Watch live horological movement reels and inspect high-detail studio photographs of our wristwatches,
+            heirloom clocks, and master atelier. Click any video or image to open the full cinema lightbox.</p>
+        </div>
+
+        <!-- Featured Photography Spotlight Mosaic -->
+        <div class="gallery-spotlight-mosaic" id="gallerySpotlightMosaic">
+          <figure class="spotlight-tile spotlight-main" data-spotlight-img="assets/images/Submariner Date Rolesor.jfif"
+            data-spotlight-title="Rolex Submariner Date Rolesor" data-spotlight-cat="Luxury"
+            data-spotlight-desc="41 mm Oystersteel &amp; 18k yellow gold diver's chronometer photographed in natural studio lighting.">
+            <img src="assets/images/Submariner Date Rolesor.jfif" alt="Rolex Submariner Date Rolesor">
+            <figcaption class="gallery-overlay">
+              <span>SIGNATURE EXHIBIT · ROLEX</span>
+              <h4>Submariner Date Rolesor</h4>
+            </figcaption>
+          </figure>
+          <figure class="spotlight-tile" data-spotlight-img="assets/images/Datejust 36 Emerald Fluted.webp"
+            data-spotlight-title="Rolex Datejust 36 Emerald" data-spotlight-cat="Luxury"
+            data-spotlight-desc="Fluted 18k gold bezel framing a deep emerald sunray dial and Jubilee bracelet.">
+            <img src="assets/images/Datejust 36 Emerald Fluted.webp" alt="Rolex Datejust 36 Emerald">
+            <figcaption class="gallery-overlay">
+              <span>ROLEX · OYSTER PERPETUAL</span>
+              <h4>Datejust 36 Emerald</h4>
+            </figcaption>
+          </figure>
+          <figure class="spotlight-tile" data-spotlight-img="assets/images/Cosmograph Daytona Heritage.webp"
+            data-spotlight-title="Cosmograph Daytona Heritage" data-spotlight-cat="Luxury"
+            data-spotlight-desc="Iconic column-wheel motorsport chronograph in two-tone Oystersteel and gold.">
+            <img src="assets/images/Cosmograph Daytona Heritage.webp" alt="Cosmograph Daytona Heritage">
+            <figcaption class="gallery-overlay">
+              <span>ROLEX · MOTORSPORT</span>
+              <h4>Cosmograph Daytona</h4>
+            </figcaption>
+          </figure>
+          <figure class="spotlight-tile" data-spotlight-img="assets/images/Curv Titanium Chronograph.jfif"
+            data-spotlight-title="Bulova Curv Titanium" data-spotlight-cat="Luxury"
+            data-spotlight-desc="Curved 262 kHz ultra-high frequency skeletonized chronograph.">
+            <img src="assets/images/Curv Titanium Chronograph.jfif" alt="Bulova Curv Titanium Chronograph">
+            <figcaption class="gallery-overlay">
+              <span>BULOVA · 262 kHz</span>
+              <h4>Curv Titanium Chronograph</h4>
+            </figcaption>
+          </figure>
+          <figure class="spotlight-tile" data-spotlight-img="assets/images/Promaster Navihawk Eco-Drive.avif"
+            data-spotlight-title="Citizen Promaster Navihawk" data-spotlight-cat="Luxury"
+            data-spotlight-desc="Light-powered atomic radio aviation chronograph with slide-rule bezel.">
+            <img src="assets/images/Promaster Navihawk Eco-Drive.avif" alt="Citizen Promaster Navihawk Eco-Drive">
+            <figcaption class="gallery-overlay">
+              <span>CITIZEN · ECO-DRIVE</span>
+              <h4>Promaster Navihawk</h4>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Featured Horology Video Cinema -->
+        <div class="video-showcase-panel" id="galleryVideoSection">
+          <div class="panel-header">
+            <div>
+              <span class="eyebrow">ATELIER CINEMA REELS</span>
+              <h3>Timepieces &amp; Movements in Motion</h3>
+            </div>
+            <div class="video-controls-bar">
+              <button type="button" class="btn btn-outline btn-sm" id="toggleAudioChimeBtn">♪ Atelier Sound:
+                OFF</button>
+              <button type="button" class="btn btn-gold btn-sm" id="openActiveVideoLightboxBtn">Expand Cinema
+                Player</button>
+            </div>
+          </div>
+
+          <div class="video-cinema-layout">
+            <div class="video-stage-card">
+              <div class="video-player-shell">
+                <video id="featuredVideoEl" class="cinema-video-el" controls playsinline muted loop
+                  poster="assets/images/Submariner Date Rolesor.jfif"></video>
+                <canvas id="featuredVideoCanvas" class="cinema-canvas-fallback" width="800" height="450"
+                  aria-label="Horological Motion Reel"></canvas>
+                <div class="video-hud-overlay">
+                  <span class="video-badge-live" id="activeVideoBadge">LUXURY · 0:45</span>
+                  <button type="button" class="video-play-pill" id="featuredPlayPauseBtn">❚❚ Pause Reel</button>
+                </div>
+                <div class="video-progress-track" aria-hidden="true">
+                  <div class="video-progress-fill" id="videoProgressFill"></div>
+                </div>
+              </div>
+              <div class="video-stage-meta">
+                <h4 id="activeVideoTitle">Swiss Luxury Collection — Rolex &amp; Chronometers in Motion</h4>
+                <p id="activeVideoCaption">Cinematic showcase panning across our Rolex Submariner, Datejust Emerald, and
+                  Cosmograph Daytona collection.</p>
+              </div>
+            </div>
+
+            <div class="video-playlist" id="galleryVideoGrid" aria-label="Horological Video Playlist"></div>
+          </div>
+        </div>
+
+        <!-- Filterable Still Images & Video Exhibits Grid -->
+        <div class="sub-section-panel">
+          <div class="panel-header">
+            <div>
+              <span class="eyebrow">CURATED ARCHIVE</span>
+              <h3>Browse Videos &amp; Studio Images</h3>
+            </div>
+            <span class="badge-gold" id="galleryCountBadge">20 Exhibits</span>
+          </div>
+
+          <div class="lineup-tabs" id="galleryTabs">
+            <button type="button" class="tab-btn active" data-gallery-cat="all">All Exhibits</button>
+            <button type="button" class="tab-btn" data-gallery-cat="video">Videos Only</button>
+            <button type="button" class="tab-btn" data-gallery-cat="image">Images Only</button>
+            <button type="button" class="tab-btn" data-gallery-cat="Luxury">Luxury</button>
+            <button type="button" class="tab-btn" data-gallery-cat="Vintage">Vintage</button>
+            <button type="button" class="tab-btn" data-gallery-cat="Smart Watches">Smart Watches</button>
+            <button type="button" class="tab-btn" data-gallery-cat="Clocks">Clocks</button>
+            <button type="button" class="tab-btn" data-gallery-cat="Atelier">Atelier</button>
+          </div>
+
+          <div class="gallery-grid" id="galleryGrid"></div>
+        </div>
+
+        <!-- Curatorial Dial & Finish Notes -->
+        <div class="sub-section-panel">
+          <span class="eyebrow">CURATORIAL STUDY</span>
+          <h3>Signature Dial &amp; Case Finishes in Our Exhibition</h3>
+          <div class="guide-grid">
+            <div class="guide-card">
+              <h4>Sunray &amp; Emerald Lacquer</h4>
+              <p>Micro-brushed metallic dials radiating from the center pinion to shift dramatically between warm studio
+                light and shade.</p>
+            </div>
+            <div class="guide-card">
+              <h4>Exposed Skeleton &amp; Guilloche</h4>
+              <p>Open-worked bridges revealing tuning-fork oscillators, balance wheels, and solid brass Westminster
+                clock trains.</p>
+            </div>
+            <div class="guide-card">
+              <h4>Brushed Oystersteel &amp; 18k Gold</h4>
+              <p>Hand-chamfered lug bevels paired with mirror-polished fluted bezels and Grade 5 brushed titanium
+                smartwatch housings.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: STORE LOCATOR (MAP + SALON AMENITIES) ==================== -->
+    <section class="spa-view" id="view-locator" data-view="locator">
+      <div class="container section-block">
+        <div class="section-header">
+          <span class="eyebrow">BOUTIQUES &amp; REPAIR SALONS</span>
+          <h2>Alberto Store Locator</h2>
+          <p>Visit any of our four flagship salons for private watch viewings, certified appraisals, or on-site master
+            repair.</p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-inputs">
+            <input type="search" id="storeSearch" class="form-control"
+              placeholder="Filter by city, state, or service (e.g., Repair)..." aria-label="Search stores">
+          </div>
+          <button type="button" class="btn btn-gold btn-sm" id="findNearestBtn">Use My Location to Find Nearest
+            Salon</button>
+        </div>
+        <p class="locator-status" id="locatorStatus"></p>
+
+        <div class="locator-layout">
+          <div class="store-list" id="storeList"></div>
+          <div class="store-map-panel" id="storeMapPanel">
+            <div class="map-visual">
+              <svg viewBox="0 0 600 360" class="us-stylized-map" role="img" aria-label="Alberto Boutiques Regional Map">
+                <defs>
+                  <radialGradient id="mapBg" cx="50%" cy="50%" r="70%">
+                    <stop offset="0%" stop-color="#1c2433" />
+                    <stop offset="100%" stop-color="#0b0e14" />
+                  </radialGradient>
+                </defs>
+                <rect width="600" height="360" rx="12" fill="url(#mapBg)" stroke="#2c3547" />
+                <g stroke="#252e40" stroke-width="1" stroke-dasharray="4 4">
+                  <line x1="0" y1="90" x2="600" y2="90" />
+                  <line x1="0" y1="180" x2="600" y2="180" />
+                  <line x1="0" y1="270" x2="600" y2="270" />
+                  <line x1="150" y1="0" x2="150" y2="360" />
+                  <line x1="300" y1="0" x2="300" y2="360" />
+                  <line x1="450" y1="0" x2="450" y2="360" />
+                </g>
+                <path
+                  d="M55 95 L165 75 L295 82 L430 70 L535 110 L510 185 L475 280 L435 235 L340 245 L255 275 L155 225 L75 190 Z"
+                  fill="#131924" stroke="#374151" stroke-width="1.8" />
+                <g id="mapPinsGroup"></g>
+              </svg>
+            </div>
+            <div class="selected-store-detail" id="selectedStoreDetail"></div>
+          </div>
+        </div>
+
+        <div class="sub-section-panel">
+          <span class="eyebrow">IN-BOUTIQUE EXPERIENCE</span>
+          <h3>Complimentary Salon Amenities</h3>
+          <div class="guide-grid">
+            <div class="guide-card">
+              <h4>Complimentary Ultrasonic Bracelet Spa</h4>
+              <p>Walk into any Alberto salon for complimentary ultrasonic bracelet cleaning and spring-bar safety
+                checks.</p>
+            </div>
+            <div class="guide-card">
+              <h4>Private Vault Viewing Rooms</h4>
+              <p>Inspect rare Rolex, estate vintage, and bespoke heirloom clocks in discreet, climate-controlled suites.
+              </p>
+            </div>
+            <div class="guide-card">
+              <h4>On-Site Appraisal &amp; Bracelet Sizing</h4>
+              <p>Immediate precision link sizing and certified appraisal intake with insured armored vault storage.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: SUPPORT (TICKET + FAQ + CARE CHECKLIST) ==================== -->
+    <section class="spa-view" id="view-support" data-view="support">
+      <div class="container section-block">
+        <div class="section-header">
+          <span class="eyebrow">CUSTOMER CARE &amp; ATELIER</span>
+          <h2>Watch Support, Repair &amp; Appraisal</h2>
+          <p>Submit a repair or appraisal request below, or browse warranty and horological care guidelines.</p>
+        </div>
+
+        <div class="support-grid">
+          <div class="card-panel">
+            <h3>Request Watch Repair or Certified Appraisal</h3>
+            <form id="supportForm" class="styled-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="supName">Full Name *</label>
+                  <input type="text" id="supName" class="form-control" required placeholder="e.g., Jonathan Mercer">
+                </div>
+                <div class="form-group">
+                  <label for="supEmail">Email Address *</label>
+                  <input type="email" id="supEmail" class="form-control" required placeholder="name@example.com">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="supService">Service Type *</label>
+                  <select id="supService" class="form-control" required>
+                    <option value="Full Mechanical Overhaul">Full Mechanical Overhaul</option>
+                    <option value="Certified Insurance Appraisal">Certified Insurance Appraisal</option>
+                    <option value="Eco-Drive / Battery &amp; Seal Test">Eco-Drive / Battery &amp; Seal Test</option>
+                    <option value="Vintage Case &amp; Dial Restoration">Vintage Case &amp; Dial Restoration</option>
+                    <option value="Clock Movement &amp; Chime Tuning">Clock Movement &amp; Chime Tuning</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="supBrand">Watch / Clock Brand *</label>
+                  <input type="text" id="supBrand" class="form-control" required
+                    placeholder="Rolex, Bulova, Citizen, Michael Kors...">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="supNotes">Condition &amp; Symptoms</label>
+                <textarea id="supNotes" class="form-control" rows="3"
+                  placeholder="Describe timing drift, water ingress, strap sizing, or appraisal purpose..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-gold">Submit Service Ticket</button>
+              <div class="form-feedback" id="supportFeedback" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <div class="card-panel">
+            <h3>Warranty &amp; Care FAQ</h3>
+            <div class="accordion" id="supportFaq">
+              <div class="accordion-item open">
+                <button type="button" class="accordion-trigger">What warranty covers Alberto Watch Company
+                  repairs?</button>
+                <div class="accordion-body">
+                  <p>Every mechanical overhaul and movement restoration performed at an Alberto atelier includes a
+                    24-month international craftsmanship warranty covering timing accuracy and seal integrity.</p>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button type="button" class="accordion-trigger">How long does a certified watch appraisal take?</button>
+                <div class="accordion-body">
+                  <p>Standard single-piece insurance and estate appraisals are completed within 48 hours and include
+                    movement inspection, serial authentication, and high-resolution photographic documentation.</p>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button type="button" class="accordion-trigger">Do you service Citizen Eco-Drive and Bulova 262 kHz
+                  watches?</button>
+                <div class="accordion-body">
+                  <p>Yes. As an authorized service center, we stock genuine Citizen Eco-Drive rechargeable capacitors,
+                    gaskets, and Bulova Precisionist calibrated components.</p>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button type="button" class="accordion-trigger">How often should a mechanical Rolex or vintage watch be
+                  serviced?</button>
+                <div class="accordion-body">
+                  <p>We recommend a comprehensive cleaning, lubrication, and gasket pressure test every 5 to 7 years—or
+                    immediately if condensation appears beneath the crystal.</p>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button type="button" class="accordion-trigger">Do you provide house calls for Grandfather &amp;
+                  Regulator clocks?</button>
+                <div class="accordion-body">
+                  <p>Yes, our master clockmakers offer in-home chime leveling, cable replacement, and movement
+                    extraction within 50 miles of our New York, Chicago, Beverly Hills, and Miami salons.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sub-section-panel">
+          <span class="eyebrow">PREVENTIVE MAINTENANCE</span>
+          <h3>Seasonal Watch Stewardship Checklist</h3>
+          <div class="guide-grid">
+            <div class="guide-card">
+              <h4>Magnetic Field Protection</h4>
+              <p>Keep mechanical watches clear of phone MagSafe rings, laptop speakers, and tablet clasps to prevent
+                hairspring magnetization.</p>
+            </div>
+            <div class="guide-card">
+              <h4>Annual Gasket Verification</h4>
+              <p>Before summer travel or swimming, request a 10-minute dry pressure check to confirm crown and caseback
+                seals remain watertight.</p>
+            </div>
+            <div class="guide-card">
+              <h4>Eco-Drive Light Exposure</h4>
+              <p>Avoid storing solar Citizen watches in closed safes for over 4 months without periodic daylight or
+                desk-lamp recharging.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: ABOUT US (HERITAGE + TIMELINE + TEAM + HQ) ==================== -->
+    <section class="spa-view" id="view-about" data-view="about">
+      <div class="container section-block">
+        <div class="section-header">
+          <span class="eyebrow">OUR HERITAGE SINCE 1984</span>
+          <h2>About Alberto Watch Company</h2>
+          <p>Four decades of Swiss-trained horology, ethical vintage curation, and personalized client stewardship.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-story card-panel">
+            <h3>A Tradition of Horological Excellence</h3>
+            <p>
+              Founded in 1984 by master watchmaker Alberto Moretti, <strong>Alberto Watch Company</strong> began as a
+              boutique restoration workshop on Fifth Avenue. Today, we stand as a premier full-service watch repair,
+              certified appraisal, and authorized retail destination.
+            </p>
+            <p>
+              Whether you are acquiring a brand-new <strong>Rolex</strong> chronometer, a solar-powered <strong>Citizen
+                Eco-Drive</strong>, a precision <strong>Bulova</strong> chronograph, a contemporary <strong>Michael
+                Kors</strong> timepiece, or restoring a cherished family heirloom clock, every piece receives
+              white-glove attention.
+            </p>
+            <div class="about-highlights">
+              <div><strong>18,500+</strong><span>Timepieces Restored</span></div>
+              <div><strong>CW21</strong><span>Certified Watchmakers</span></div>
+              <div><strong>GIA &amp; NAWCC</strong><span>Accredited Appraisers</span></div>
+            </div>
+          </div>
+
+          <div class="card-panel contact-summary-card">
+            <h3>Flagship Headquarters</h3>
+            <ul class="contact-detail-list">
+              <li><span>Organization</span><strong>Alberto Watch Company LLC</strong></li>
+              <li><span>Email ID</span><a href="mailto:concierge@albertowatchco.com">concierge@albertowatchco.com</a>
+              </li>
+              <li><span>Address</span><strong>742 Fifth Avenue, Suite 400, New York, NY 10019</strong></li>
+              <li><span>Contact Number</span><a href="tel:+12125550194">+1 (212) 555-0194</a></li>
+              <li><span>Atelier Hours</span><strong>Mon – Sat: 10:00 AM – 7:00 PM EST</strong></li>
+            </ul>
+            <div class="mt-1">
+              <button type="button" class="btn btn-gold btn-sm" data-nav-target="contact">Message Concierge</button>
+              <button type="button" class="btn btn-outline btn-sm" data-nav-target="locator">View All Salons</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Heritage Timeline 1984 - 2026 -->
+        <div class="sub-section-panel">
+          <span class="eyebrow">MILESTONES</span>
+          <h3>Our Horological Timeline (1984 – 2026)</h3>
+          <div class="timeline-list" id="aboutTimelineList"></div>
+        </div>
+
+        <!-- Master Watchmakers & Appraisers -->
+        <div class="sub-section-panel">
+          <span class="eyebrow">LEADERSHIP &amp; BENCHMASTERS</span>
+          <h3>Meet Our Master Watchmakers &amp; Appraisers</h3>
+          <div class="guide-grid" id="aboutTeamGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: CONTACT US ==================== -->
+    <section class="spa-view" id="view-contact" data-view="contact">
+      <div class="container section-block">
+        <div class="section-header">
+          <span class="eyebrow">PRIVATE CONCIERGE</span>
+          <h2>Contact Alberto Watch Company</h2>
+          <p>Reach our horological specialists directly by phone, email, or private appointment.</p>
+        </div>
+
+        <div class="support-grid">
+          <div class="card-panel">
+            <h3>Official Contact Directory</h3>
+            <ul class="contact-detail-list large">
+              <li>
+                <span>Email ID</span>
+                <a href="mailto:concierge@albertowatchco.com">concierge@albertowatchco.com</a>
+              </li>
+              <li>
+                <span>Flagship Address</span>
+                <strong>742 Fifth Avenue, Suite 400, New York, NY 10019, USA</strong>
+              </li>
+              <li>
+                <span>Contact Number</span>
+                <a href="tel:+12125550194">+1 (212) 555-0194</a>
+              </li>
+              <li>
+                <span>Repair Desk Extension</span>
+                <strong>+1 (212) 555-0198 (Direct Atelier)</strong>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card-panel">
+            <h3>Send a Concierge Inquiry</h3>
+            <form id="contactForm" class="styled-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="conName">Your Name *</label>
+                  <input type="text" id="conName" class="form-control" required placeholder="Full Name">
+                </div>
+                <div class="form-group">
+                  <label for="conEmail">Email Address *</label>
+                  <input type="email" id="conEmail" class="form-control" required placeholder="you@example.com">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="conSubject">Subject *</label>
+                <input type="text" id="conSubject" class="form-control" required
+                  placeholder="Private Viewing / Appraisal / Order Inquiry">
+              </div>
+              <div class="form-group">
+                <label for="conMessage">Message *</label>
+                <textarea id="conMessage" class="form-control" rows="3" required
+                  placeholder="How may our watch specialists assist you?"></textarea>
+              </div>
+              <button type="submit" class="btn btn-gold">Send Inquiry</button>
+              <div class="form-feedback" id="contactFeedback" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: SITE MAP ==================== -->
+    <section class="spa-view" id="view-sitemap" data-view="sitemap">
+      <div class="container section-block">
+        <div class="section-header">
+          <span class="eyebrow">PORTAL DIRECTORY</span>
+          <h2>Site Map</h2>
+          <p>Quick-access architecture for every section, watch collection, horological service, and boutique.</p>
+        </div>
+
+        <div class="sitemap-grid">
+          <div class="card-panel">
+            <h3>Main Navigation</h3>
+            <ul class="sitemap-links">
+              <li><a href="#home" data-route="home">Home Overview</a></li>
+              <li><a href="#products" data-route="products" data-lineup="all">All Products Catalog</a></li>
+              <li><a href="#technology" data-route="technology">Watch &amp; Clock Technology</a></li>
+              <li><a href="#pricelist" data-route="pricelist">Complete Price List</a></li>
+              <li><a href="#gallery" data-route="gallery">Horological Gallery</a></li>
+            </ul>
+          </div>
+          <div class="card-panel">
+            <h3>Product Line-Ups</h3>
+            <ul class="sitemap-links">
+              <li><a href="#products/luxury" data-route="products" data-lineup="Luxury">Luxury Watches (Rolex, Bulova,
+                  MK)</a></li>
+              <li><a href="#products/vintage" data-route="products" data-lineup="Vintage">Vintage Collection</a></li>
+              <li><a href="#products/smart" data-route="products" data-lineup="Smart Watches">Smart Watches</a></li>
+              <li><a href="#products/clocks" data-route="products" data-lineup="Clocks">Heirloom Mantel &amp; Regulator
+                  Clocks</a></li>
+            </ul>
+          </div>
+          <div class="card-panel">
+            <h3>Services &amp; Company</h3>
+            <ul class="sitemap-links">
+              <li><a href="#locator" data-route="locator">Store Locator</a></li>
+              <li><a href="#support" data-route="support">Watch Repair &amp; Appraisal Support</a></li>
+              <li><a href="#about" data-route="about">About Us</a></li>
+              <li><a href="#contact" data-route="contact">Contact Us</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand-logo static">
+          <img src="assets/images/logo-crest.svg" alt="Alberto Watch Company Logo" width="40" height="40">
+          <div class="brand-text">
+            <span class="brand-name">ALBERTO</span>
+            <span class="brand-sub">WATCH COMPANY</span>
+          </div>
+        </div>
+        <p class="footer-copy">Full-service watch repair, certified horological appraisals, and fine timepiece retail
+          since 1984.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Collections</h4>
+        <ul>
+          <li><a href="#products/luxury" data-route="products" data-lineup="Luxury">Luxury Watches</a></li>
+          <li><a href="#products/vintage" data-route="products" data-lineup="Vintage">Vintage Collection</a></li>
+          <li><a href="#products/smart" data-route="products" data-lineup="Smart Watches">Smart Watches</a></li>
+          <li><a href="#products/clocks" data-route="products" data-lineup="Clocks">Heirloom Clocks</a></li>
+          <li><a href="#pricelist" data-route="pricelist">Price List</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#sitemap" data-route="sitemap">Site Map</a></li>
+          <li><a href="#gallery" data-route="gallery">Gallery</a></li>
+          <li><a href="#about" data-route="about">About Us</a></li>
+          <li><a href="#contact" data-route="contact">Contact Us</a></li>
+          <li><a href="#locator" data-route="locator">Store Locator</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Concierge</h4>
+        <p class="footer-contact-line"><strong>Email:</strong> concierge@albertowatchco.com</p>
+        <p class="footer-contact-line"><strong>Phone:</strong> +1 (212) 555-0194</p>
+        <p class="footer-contact-line"><strong>Address:</strong> 742 Fifth Ave, Suite 400, NY</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>&copy; <span id="footerYear">2026</span> Alberto Watch Company. All Rights Reserved.</span>
+        <div class="footer-quick-links">
+          <a href="#sitemap" data-route="sitemap">Site Map</a>
+          <a href="#gallery" data-route="gallery">Gallery</a>
+          <a href="#about" data-route="about">About Us</a>
+          <a href="#contact" data-route="contact">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bottom Continuous Scrolling Ticker (Date, Live Time & HTML5 Geolocation) -->
+  <div class="bottom-ticker" role="region" aria-label="Live Date, Time, and Location Ticker">
+    <button type="button" class="ticker-geo-btn" id="refreshLocationBtn"
+      title="Detect precise location via HTML5 Geolocation">
+      ⌖ Locate
+    </button>
+    <div class="ticker-viewport">
+      <div class="ticker-track" id="tickerTrack">
+        <span class="ticker-segment" id="tickerSegmentA">Loading live date, time, and location...</span>
+        <span class="ticker-segment" id="tickerSegmentB" aria-hidden="true">Loading live date, time, and
+          location...</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Watch Details Popup Modal -->
+  <div class="modal-backdrop" id="watchModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-window">
+      <button type="button" class="modal-close" id="closeWatchModal"
+        aria-label="Close watch details popup">&times;</button>
+      <div class="modal-content-grid">
+        <div class="modal-media">
+          <img id="modalImg" src="" alt="">
+          <span class="modal-badge" id="modalLineupBadge"></span>
+        </div>
+        <div class="modal-info">
+          <span class="modal-brand" id="modalBrand"></span>
+          <h3 id="modalTitle"></h3>
+          <p class="modal-ref" id="modalRef"></p>
+          <div class="modal-price" id="modalPrice"></div>
+          <p class="modal-desc" id="modalDesc"></p>
+          <dl class="modal-specs" id="modalSpecs"></dl>
+          <div class="modal-actions">
+            <button type="button" class="btn btn-gold" id="modalInquireBtn">Inquire / Book Viewing</button>
+            <button type="button" class="btn btn-outline" id="modalCloseBtn">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gallery Lightbox Popup (Supports Both Images and Videos) -->
+  <div class="modal-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="modal-window lightbox-window">
+      <button type="button" class="modal-close" id="closeLightboxModal"
+        aria-label="Close gallery preview">&times;</button>
+      <div class="lightbox-body">
+        <img id="lightboxImg" src="" alt="">
+        <div class="lightbox-video-wrap" id="lightboxVideoWrap" hidden>
+          <video id="lightboxVideoEl" class="cinema-video-el" controls playsinline muted loop></video>
+          <canvas id="lightboxVideoCanvas" class="cinema-canvas-fallback" width="800" height="450"></canvas>
+        </div>
+        <div class="lightbox-caption">
+          <span class="modal-brand" id="lightboxCat"></span>
+          <h3 id="lightboxTitle"></h3>
+          <p id="lightboxDesc"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+
+</html>

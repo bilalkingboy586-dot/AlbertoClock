@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img" aria-label="Alberto Certified Horological Appraisal Dossier">
+  <defs>
+    <radialGradient id="bgCert" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#221d17"/>
+      <stop offset="100%" stop-color="#090b10"/>
+    </radialGradient>
+    <linearGradient id="parchment" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbf5e6"/>
+      <stop offset="100%" stop-color="#e5d7b8"/>
+    </linearGradient>
+    <linearGradient id="sealGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fae9a8"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#8b6914"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bgCert)"/>
+  <!-- Certificate Sheet -->
+  <rect x="85" y="42" width="430" height="366" rx="6" fill="url(#parchment)" stroke="url(#sealGold)" stroke-width="4"/>
+  <rect x="98" y="55" width="404" height="340" fill="none" stroke="#9e7b22" stroke-width="1.2"/>
+  <text x="300" y="94" font-family="Georgia, serif" font-size="18" font-weight="bold" letter-spacing="3" fill="#2b1e08" text-anchor="middle">ALBERTO WATCH COMPANY</text>
+  <text x="300" y="114" font-family="Arial, sans-serif" font-size="9.5" letter-spacing="2.4" fill="#8b6914" text-anchor="middle">CERTIFIED HOROLOGICAL APPRAISAL</text>
+  <line x1="145" y1="128" x2="455" y2="128" stroke="#c5a059" stroke-width="1"/>
+  <!-- Document Lines -->
+  <g fill="#4a3922" font-family="Georgia, serif" font-size="12">
+    <text x="132" y="162">Reference: 126613LN · Serial Verified</text>
+    <text x="132" y="188">Caliber Rating: +1.0 sec/day · 5 Positions</text>
+    <text x="132" y="214">Case &amp; Dial: Authentic 18k Gold &amp; Oystersteel</text>
+    <text x="132" y="240">Accreditation: GIA &amp; NAWCC Replacement Value</text>
+  </g>
+  <!-- Gold Embossed Wax Seal -->
+  <circle cx="415" cy="316" r="42" fill="url(#sealGold)"/>
+  <circle cx="415" cy="316" r="34" fill="none" stroke="#7c5617" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <text x="415" y="313" font-family="Georgia, serif" font-size="10" font-weight="bold" fill="#2b1e08" text-anchor="middle">CERTIFIED</text>
+  <text x="415" y="327" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#2b1e08" text-anchor="middle">EST. 1984</text>
+  <!-- Signature Line -->
+  <path d="M136 334 Q165 308 190 330 T248 322" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <line x1="130" y1="344" x2="275" y2="344" stroke="#7c5617" stroke-width="1"/>
+  <text x="130" y="360" font-family="Arial, sans-serif" font-size="9" fill="#5b4628">Elena Vance, Director of Appraisals</text>
+</svg>

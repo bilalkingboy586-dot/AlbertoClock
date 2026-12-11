@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Citizen Eco-Drive Solar Chronograph">
+  <defs>
+    <radialGradient id="bgEco" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#172436"/>
+      <stop offset="100%" stop-color="#080c14"/>
+    </radialGradient>
+    <linearGradient id="goldSt" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b6914"/>
+      <stop offset="30%" stop-color="#f3df9b"/>
+      <stop offset="60%" stop-color="#c9a032"/>
+      <stop offset="100%" stop-color="#7a5b10"/>
+    </linearGradient>
+    <radialGradient id="navyDial" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#16325b"/>
+      <stop offset="100%" stop-color="#071326"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bgEco)"/>
+  <ellipse cx="200" cy="365" rx="88" ry="12" fill="#000" opacity="0.55"/>
+  <!-- Gold & Steel Strap -->
+  <rect x="150" y="25" width="100" height="82" rx="6" fill="url(#goldSt)"/>
+  <rect x="150" y="293" width="100" height="82" rx="6" fill="url(#goldSt)"/>
+  <!-- Chrono Pushers -->
+  <rect x="285" y="138" width="15" height="14" rx="3" fill="url(#goldSt)" transform="rotate(24 285 138)"/>
+  <rect x="293" y="187" width="16" height="26" rx="4" fill="url(#goldSt)"/>
+  <rect x="280" y="248" width="15" height="14" rx="3" fill="url(#goldSt)" transform="rotate(-24 280 248)"/>
+  <!-- Case -->
+  <circle cx="200" cy="200" r="98" fill="url(#goldSt)"/>
+  <circle cx="200" cy="200" r="88" fill="#0c1b33" stroke="#d4af37" stroke-width="1.5"/>
+  <circle cx="200" cy="200" r="78" fill="url(#navyDial)"/>
+  <!-- Tachymeter Ticks -->
+  <g stroke="#d4af37" stroke-width="1.3">
+    <line x1="200" y1="124" x2="200" y2="134"/>
+    <line x1="200" y1="266" x2="200" y2="276"/>
+    <line x1="124" y1="200" x2="134" y2="200"/>
+    <line x1="266" y1="200" x2="276" y2="200"/>
+  </g>
+  <!-- 3 Chronograph Sub-dials -->
+  <circle cx="164" cy="200" r="19" fill="#091529" stroke="#d4af37" stroke-width="1.2"/>
+  <line x1="164" y1="200" x2="164" y2="186" stroke="#f5f1e8" stroke-width="1.5"/>
+  <circle cx="200" cy="238" r="19" fill="#091529" stroke="#d4af37" stroke-width="1.2"/>
+  <line x1="200" y1="238" x2="212" y2="232" stroke="#d4af37" stroke-width="1.5"/>
+  <circle cx="236" cy="200" r="19" fill="#091529" stroke="#d4af37" stroke-width="1.2"/>
+  <line x1="236" y1="200" x2="225" y2="192" stroke="#f5f1e8" stroke-width="1.5"/>
+  <!-- Branding -->
+  <text x="200" y="156" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" letter-spacing="2" fill="#f5f1e8" text-anchor="middle">CITIZEN</text>
+  <text x="200" y="167" font-family="Arial, sans-serif" font-size="6.5" letter-spacing="1.2" fill="#5ce1e6" text-anchor="middle">ECO-DRIVE</text>
+  <!-- Hands -->
+  <line x1="200" y1="200" x2="166" y2="170" stroke="#f3df9b" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="200" y1="200" x2="245" y2="165" stroke="#f5f1e8" stroke-width="3" stroke-linecap="round"/>
+  <line x1="200" y1="215" x2="200" y2="132" stroke="#5ce1e6" stroke-width="1.3" stroke-linecap="round"/>
+  <circle cx="200" cy="200" r="4.5" fill="#f3df9b"/>
+</svg>

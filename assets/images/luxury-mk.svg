@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Michael Kors Bradshaw Gold Watch">
+  <defs>
+    <radialGradient id="bgMK" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#2b2316"/>
+      <stop offset="100%" stop-color="#0b0907"/>
+    </radialGradient>
+    <linearGradient id="champGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9e7622"/>
+      <stop offset="35%" stop-color="#fceab8"/>
+      <stop offset="65%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#876317"/>
+    </linearGradient>
+    <radialGradient id="sunburstGold" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#ebd397"/>
+      <stop offset="100%" stop-color="#a8802a"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bgMK)"/>
+  <ellipse cx="200" cy="365" rx="85" ry="11" fill="#000" opacity="0.55"/>
+  <rect x="152" y="25" width="96" height="82" rx="6" fill="url(#champGold)"/>
+  <rect x="152" y="293" width="96" height="82" rx="6" fill="url(#champGold)"/>
+  <circle cx="200" cy="200" r="96" fill="url(#champGold)"/>
+  <circle cx="200" cy="200" r="85" fill="url(#sunburstGold)" stroke="#6e5010" stroke-width="1.5"/>
+  <!-- Roman Numerals -->
+  <g fill="#2b1e08" font-family="Georgia, serif" font-size="13" font-weight="bold" text-anchor="middle">
+    <text x="200" y="138">XII</text>
+    <text x="261" y="205">III</text>
+    <text x="200" y="272">VI</text>
+    <text x="139" y="205">IX</text>
+  </g>
+  <!-- 3 Subdials -->
+  <circle cx="168" cy="200" r="16" fill="#d8b86a" stroke="#7c5b14" stroke-width="1"/>
+  <circle cx="200" cy="232" r="16" fill="#d8b86a" stroke="#7c5b14" stroke-width="1"/>
+  <circle cx="232" cy="200" r="16" fill="#d8b86a" stroke="#7c5b14" stroke-width="1"/>
+  <text x="200" y="162" font-family="Arial, sans-serif" font-size="8" font-weight="bold" letter-spacing="1.8" fill="#2b1e08" text-anchor="middle">MICHAEL KORS</text>
+  <line x1="200" y1="200" x2="170" y2="173" stroke="#2b1e08" stroke-width="4" stroke-linecap="round"/>
+  <line x1="200" y1="200" x2="244" y2="168" stroke="#2b1e08" stroke-width="2.8" stroke-linecap="round"/>
+  <circle cx="200" cy="200" r="4" fill="#2b1e08"/>
+</svg>
